@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Water Usage Tracker</title>
+
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+  
+  <link rel="stylesheet" href="style.css">
+
+  
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<h1>💧 Smart Water Usage Tracker</h1>
+
+<div class="container">
+  <label>Bathing (litres)</label>
+  <input id="bathing" type="number" placeholder="e.g. 40">
+
+  <label>Washing Clothes (litres)</label>
+  <input id="washing" type="number" placeholder="e.g. 20">
+
+  <label>Drinking (litres)</label>
+  <input id="drinking" type="number" placeholder="e.g. 5">
+
+  <label>Cooking (litres)</label>
+  <input id="cooking" type="number" placeholder="e.g. 3">
+
+  <button onclick="calculate()">Calculate Total  Usage</button>
+
+  <div id="resultBox"></div>
+
+  <canvas id="myChart" style="margin-top: 20px;"></canvas>
+
+  <div class="tips">
+    <h2>🌱 Save Water Tips</h2>
+    <ul>
+      <li>Take shorter showers.</li>
+      <li>Turn off tap while brushing teeth.</li>
+      <li>Reuse RO water for cleaning.</li>
+      <li>Use bucket instead of running tap.</li>
+    </ul>
+  </div>
+</div>
+<script src="script.js"></script>
+
+</body>
+</html>
